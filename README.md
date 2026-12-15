@@ -1,5 +1,11 @@
 # No emotion-specific image-computable code in the human left amygdala — analysis code
 
+Compare a model trained on faces with one trained on scenes. Do they predict the same pattern in the left amygdala?
+
+**[YouTube tutorial](https://youtu.be/BnpBFWHuGXA)** · **[Educational companion (PDF)](https://github.com/patrickiben/amygdala-invariance/blob/main/education/COMPANION.pdf)** · [Interactive demo](https://patrickiben.github.io/patrickiben/studies/signal/) · [Chapters and transcript](https://patrickiben.github.io/patrickiben/studies/signal/transcript.html)
+
+<a href="https://youtu.be/BnpBFWHuGXA"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/f41bb95ceaf617689c6065fbbe698aeb86ec2109/docs/studies/signal/cover.png" width="448" alt="Watch What Did the Brain Model Recognize?"></a>
+
 This repository is the permanent code deposit for the manuscript **"No emotion-specific
 image-computable code in the human left amygdala"** (Patrick Iben, Independent Researcher,
 Saint Petersburg FL; ORCID [0009-0005-2443-7973](https://orcid.org/0009-0005-2443-7973)).
