@@ -2,9 +2,9 @@
 
 Compare a model trained on faces with one trained on scenes. Do they predict the same pattern in the left amygdala?
 
-**[YouTube tutorial](https://youtu.be/BnpBFWHuGXA)** · **[Educational companion (PDF)](https://github.com/patrickiben/amygdala-invariance/blob/main/education/COMPANION.pdf)** · [Interactive demo](https://patrickiben.github.io/patrickiben/studies/signal/) · [Chapters and transcript](https://patrickiben.github.io/patrickiben/studies/signal/transcript.html)
+**[YouTube tutorial](https://youtu.be/PGsBdz6xVm0)** · **[Educational companion (PDF)](https://github.com/patrickiben/amygdala-invariance/blob/main/education/COMPANION.pdf)** · [Interactive demo](https://patrickiben.github.io/patrickiben/studies/signal/) · [Chapters and transcript](https://patrickiben.github.io/patrickiben/studies/signal/transcript.html)
 
-<a href="https://youtu.be/BnpBFWHuGXA"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/f41bb95ceaf617689c6065fbbe698aeb86ec2109/docs/studies/signal/cover.png" width="448" alt="Watch What Did the Brain Model Recognize?"></a>
+<a href="https://youtu.be/PGsBdz6xVm0"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/main/docs/studies/signal/cover.png" width="448" alt="Watch What Can 442 Neurons Tell Us About AI and Emotion?"></a>
 
 This repository is the permanent code deposit for the manuscript **"No emotion-specific
 image-computable code in the human left amygdala"** (Patrick Iben, Independent Researcher,
