@@ -1,6 +1,8 @@
 # No emotion-specific image-computable code in the human left amygdala — analysis code
 
-Compare a model trained on faces with one trained on scenes. Do they predict the same pattern in the left amygdala?
+**Does the finding survive a change of model?** In the corrected movie analysis, two emotion models agreed on patterns of brain activity in the fusiform cortex. In the left amygdala, one showed a small advantage over a general vision model. The second did not reproduce that advantage.
+
+Read the [preprint](https://doi.org/10.5281/zenodo.21422754) alongside the [corrected comparison](real_data/scripts/reanalysis/results/second_affect_swap_result.txt). The wider study brings together brain imaging during movies and face viewing, individual neuron recordings and audio to ask how much of the result depends on the model.
 
 **[YouTube tutorial](https://youtu.be/PGsBdz6xVm0)** · **[Educational companion (PDF)](https://github.com/patrickiben/amygdala-invariance/blob/main/education/COMPANION.pdf)** · [Interactive demo](https://patrickiben.github.io/patrickiben/studies/signal/) · [Chapters and transcript](https://patrickiben.github.io/patrickiben/studies/signal/transcript.html)
 
